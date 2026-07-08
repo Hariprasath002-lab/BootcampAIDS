@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Hello, World!</title>
+    <link rel="stylesheet" href="styles.css" type="text/css" media="all" />
+  </head>
+  <body>
+    <div id="container">
+      <div id= "set1">
+        <img src="https://media.istockphoto.com/id/1830126474/photo/portrait-of-a-business-man-sitting-in-an-office.jpg?s=612x612&w=0&k=20&c=jFJl6x5NUZOXEH230n2asejE-vDZ0YtATM0pbfJFTgk=" alt="" /> 
+          <p><b><h1>ALBERT</h1></b></p>
+          <p><b><h2>web developer</h2></b></p>
+      </div>
+      <div id="set2">
+        <p><h1>PROFILE DETAILS</h3></p>
+        <p><h2><b>NAME:Albert</b></h2></p>
+        <p><h2><b>AGE:22</b></h2></p>
+        <p><h2><b>Mobile:9736374622</b></h2></p>
+        <p><h2><b>ADRESS:xxxyyyyzzz..</b></h2></p>
+      </div>
+    </div>
+  </body>
+</html>
+
+#container{
+  height:500px;
+  width:auto;
+  border:2px solid;
+  border-radius:30px;
+  background-image:linear-gradient(rgb(115, 143, 255),rgb(233, 46, 46),rgb(241, 175, 52));
+  display:flex
+}
+#set1{
+  height:300px;
+  width:200px;
+  border:3px solid ;
+  margin-left:30px;
+  margin-top:50px;
+  background-color:rgb(240, 226, 226);
+  text-align: center;
+  color:black
+}
+img{
+  height:100px;
+  width:100px;
+  margin-left:0px;
+  margin-top:10px;
+  border-radius:80px
+}
+#set2{
+   height:400px;
+  width:400px;
+  border:3px solid ;
+  margin-left:70px;
+  margin-top:50px;
+  background-color: rgba(240,226,226);
+  text-align: center;
+  color:black;
+}
